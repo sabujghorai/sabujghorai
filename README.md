@@ -195,54 +195,50 @@ I'm currently focused on building a strong foundation in **Data Structures & Alg
 
 ---
 
+
 <h2 align="center">🚀 Tech Stack</h2>
 
 <div align="center">
   <table>
-      <td align="center" width="96">
-        <div style="display: flex; align-items: flex-start;">
-          <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
-        </div>
+    <tr>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=python" width="65" height="65" alt="Python" />
         <br>Python
       </td>
-      <td align="center" width="96">
-        <div style="display: flex; align-items: flex-start;">
-          <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
-        </div>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=c" width="65" height="65" alt="C" />
         <br>C
       </td>
-      <td align="center" width="96">
-        <img src="https://www.readmecodegen.com/api/social-icon?name=html5&size=72&animation=glow&animationDuration=2.9" alt="html5" />
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=html" width="65" height="65" alt="HTML" />
         <br>HTML
       </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mysql" alt="SQL" width="65" height="65"/>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=mysql" width="65" height="65" alt="MySQL" />
         <br>SQL
       </td>
     </tr>
     <tr>
-      <td align="center" width="96">
-        <img src="https://www.readmecodegen.com/api/social-icon?name=git&size=96&animation=glow&animationDuration=2.9" alt="git" />
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=git" width="65" height="65" alt="Git" />
         <br>Git
       </td>
-      <td align="center" width="96">
-        <div style="display: flex;">
-          <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
-        </div>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=github" width="65" height="65" alt="GitHub" />
         <br>GitHub
       </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="65" height="65"/>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=linux" width="65" height="65" alt="Linux" />
         <br>Linux
       </td>
-      <td align="center" width="96">
-        <div style="display: flex;">
-          <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
-        </div>
+      <td align="center" width="120">
+        <img src="https://skillicons.dev/icons?i=docker" width="65" height="65" alt="Docker" />
         <br>Docker
       </td>
+    </tr>
   </table>
 </div>
+
 
 <h2 align="center"></h2>
 
