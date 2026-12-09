@@ -254,7 +254,6 @@ I'm currently focused on building a strong foundation in **Data Structures & Alg
 </p>
 
 ---
-
 ## 🎮 Interactive Contribution Graph (Activity Graph)
 
 <p align="center">
