@@ -59,10 +59,10 @@ I'm currently focused on building a strong foundation in **Data Structures & Alg
 | | |
 |---|---|
 | 📍 Location | Kolkata, West Bengal, India |
-| 💼 Role | Cloud & MLOps Engineer |
+| 💼 Role | Aspiring Cloud & MLOps Engineer |
 | 🗂️ Repos | 10+ Public on GitHub |
 | 🏆 GitHub | Pull Shark 🦈 · Quickdraw 🐙 |
-| 💻 Languages | Python, SQL, JavaScript |
+| 💻 Languages | Python, C, SQL, JavaScript |
 | 🌐 Interests | Web Development, Cloud, MLOps |
 | 📚 Currently Learning | DSA, AWS, Docker, SQL |
 | 📊 Contributions | 2,777 total (since May 2025) |
@@ -81,7 +81,39 @@ I'm currently focused on building a strong foundation in **Data Structures & Alg
 
 ---
 
-<h2>🎯 Roadmap — 2026 → 2027</h2>
+<h2 align="center">🚀 Tech Stack</h2>
+
+<div align="center">
+
+<h3>💻 Languages & Web</h3>
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=python" width="55" height="55" alt="Python" /><br><b>Python</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=c" width="55" height="55" alt="C" /><br><b>C</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=html" width="55" height="55" alt="HTML" /><br><b>HTML</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=css" width="55" height="55" alt="CSS" /><br><b>CSS</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql" width="55" height="55" alt="SQL" /><br><b>SQL</b></td>
+  </tr>
+</table>
+
+<h3>⚙️ DevOps & Tools</h3>
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=git" width="55" height="55" alt="Git" /><br><b>Git</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=github" width="55" height="55" alt="GitHub" /><br><b>GitHub</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=linux" width="55" height="55" alt="Linux" /><br><b>Linux</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker" width="55" height="55" alt="Docker" /><br><b>Docker</b></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/yaml/yaml-original.svg" width="55" height="55" alt="YAML" /><br><b>YAML</b></td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">🎯 Roadmap — 2026 → 2027</h2>
 
 <table>
 <tr>
@@ -177,7 +209,7 @@ I'm currently focused on building a strong foundation in **Data Structures & Alg
 
 ---
 
-## Personal Portfolio
+<h2 align="center">🌐 Personal Portfolio</h2>
 <p align="center">
   <a href="https://sabuj-ghorai-pesonal-portfolio.lovable.app">
     <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-blue?style=for-the-badge" alt="Portfolio">
@@ -186,83 +218,36 @@ I'm currently focused on building a strong foundation in **Data Structures & Alg
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sabujghorai&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabujghorai&theme=radical" />
+  <img src="https://streak-stats.demolab.com/?user=sabujghorai&theme=radical" />
 </p>
 
 ---
 
 
-<h2 align="center">🚀 Tech Stack</h2>
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=python" width="65" height="65" alt="Python" />
-        <br>Python
-      </td>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=c" width="65" height="65" alt="C" />
-        <br>C
-      </td>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=html" width="65" height="65" alt="HTML" />
-        <br>HTML
-      </td>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=mysql" width="65" height="65" alt="MySQL" />
-        <br>SQL
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=git" width="65" height="65" alt="Git" />
-        <br>Git
-      </td>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=github" width="65" height="65" alt="GitHub" />
-        <br>GitHub
-      </td>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=linux" width="65" height="65" alt="Linux" />
-        <br>Linux
-      </td>
-      <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=docker" width="65" height="65" alt="Docker" />
-        <br>Docker
-      </td>
-    </tr>
-  </table>
-</div>
-
-
-<h2 align="center"></h2>
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://github.com/sanidhyy/sanidhyy/blob/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/sabujghorai/sabujghorai/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ---
- ## My GitHub Activity
+<h2 align="center">📈 My GitHub Activity</h2>
 
  <p align="center">
   <img src="https://gitlyy.vercel.app/api/contribution?username=sabujghorai&hide_border=true" alt="GitHub Contribution Graph">
 </p>
 
 ---
-## 🎮 Interactive Contribution Graph (Activity Graph)
+<h2 align="center">🎮 Contribution Activity Graph</h2>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabujghorai&theme=react-dark&hide_border=true" />
 </p>
 ---
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Thanks+for+visiting!+Let's+build+something+awesome+🚀" />
-</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Thanks+for+visiting!+Let's+connect+and+build+something+awesome!" alt="Typing SVG" />
